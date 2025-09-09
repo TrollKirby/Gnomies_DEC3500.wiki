@@ -94,16 +94,6 @@ Location dependence design:
 https://designforlocation.org/overview.html
 
 
-Isaac’s random experience idea:
-Example scenario (many ways it could be implemented)
-The group as a whole works out of one shared document
-Structure as follows: 
-At any given time 2 people cannot view the previous parts of the shared document. One is the Writer the other the Editor
-Everyone else aside from those two can see everything in the document except what they are working on.
-The "Writer" must rely on the other members of the group to provide suggestions and influence the content of the writing (putting it in their own words)
-After a set time, the writer cannot write anymore, and the editor has a breif moment to raise things with the group.
-After that, the writer becomes a normal group member, the editor becomes the writer, and someone else becomes the editor, each person gaining or losing access to the shared document as dictated by their role
-
 Accessibility in collaborative writing spaces
 https://dl.acm.org/doi/pdf/10.1145/3267305.3277807
 Many of the tools created don’t allocate for visually impaired peoples
