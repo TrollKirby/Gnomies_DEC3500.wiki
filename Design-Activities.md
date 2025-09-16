@@ -2,6 +2,8 @@
 
 Figma Here
 
+First prototype:
+
 <img width="1338" height="576" alt="Screen Shot 2025-09-16 at 12 29 18" src="https://github.com/user-attachments/assets/60c0a656-c8b9-48a7-80d5-a6a8d23da59c" />
 
 <img width="1371" height="633" alt="Screen Shot 2025-09-16 at 12 30 14" src="https://github.com/user-attachments/assets/8ea3b8a4-f0a5-4210-923b-e6e264321876" />
