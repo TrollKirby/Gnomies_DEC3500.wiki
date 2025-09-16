@@ -1,4 +1,5 @@
 **Design Implications**
+
 Potential Issues that could be eased/addressed
 * Can be daunting to share with a group
 * writers block may prevent effective participation 
