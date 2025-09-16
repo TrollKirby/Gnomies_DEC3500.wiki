@@ -1,8 +1,14 @@
 The following papers were considered during the research process:
 
 1. Designing and Evaluating a Collaborative Writing Process with Gamification Elements: Toward a Framework for Gamifying Collaboration Processes - (Includes Frameworks) https://aisel.aisnet.org/cgi/viewcontent.cgi?article=1146&context=thci
+* Gamification: when game design elements are used in non-game contexts [Wiethof, Tavanapour, Bittner]
+* Game elements help the user focus on a definitive outcome, and engage in meaningful activity
+* Testing a prototype that contained game elements with experts revealed varying levels of success depending on the game element itself
 
-* Gamification covers components such as participation, engagement and motivation; this implies that gamification elements may influence an individual’s engagement and performance
+<img width="1131" height="336" alt="Screen Shot 2025-09-16 at 13 06 14" src="https://github.com/user-attachments/assets/138c3fcb-1a04-45cd-b200-eab577ce1aef" />
+
+* Conclusion: design principles built on game elements do help with participation and engagement in collaborative processes
+
 
 2. A MINIMALIST APPROACH TO THE DEVELOPMENT OF A WORD PROCESSOR SUPPORTING GROUP WRITING ACTIVITIES: https://dl.acm.org/doi/pdf/10.1145/122831.122846
 
@@ -18,11 +24,11 @@ The following requirements must be satisfied to fulfil the requirements of a gro
 * Reliable data storage
 * Data privacy
 
-“Current networking, workstation and software engineering technologies make it feasible to develop word processors supporting collaborative writing processes within organizations. It is feasible to offer the full functionality required with minimal extensions to current word processing user interfaces requiring little change in work practice. This is an effective way of supporting a versioning and annotation system for the production of documents by a group of people.”
-
 3. Open Collaborative Writing: Investigation of the Fork-and-Pull Model
 https://dl.acm.org/doi/pdf/10.1145/3449211
-
+* The fork-and-pull model creates independent workspaces and simplifies editing
+* The model makes documentation more efficient
+* The model allows a shared document to grow and develop over time through incremental edits and contributions by authors
 * Works well in large settings, but suffers in small groups and when contributors know each other well due to friction of the pull request system.
 * Creates a network of authors, who can pull resources but cant shift them
 
@@ -30,13 +36,16 @@ https://dl.acm.org/doi/pdf/10.1145/3449211
 
 4. https://www.researchgate.net/publication/374858897_DIGITAL_APPROACH_TO_TEACH_CREATIVE_WRITING_WITH_SECONDARY_STUDENT_LEARNERS_OF_ENGLISH
 DIGITAL APPROACH TO TEACH CREATIVE WRITING WITH SECONDARY STUDENT LEARNERS OF ENGLISH
-
-* “teaching creativity and collaborative writing through digital platforms leads to significant benefits in the writing process, creativity, and writing achievements, such as learning linguistic rules and expanding vocabulary”
-* “digital pedagogical strategies that can contribute to the creative and collaborative writing competence, in a foreign language with secondary school students are learner-centered, engaging, and encouraging approaches taking into consideration their interests along with the curricular objectives”
-
+* Working collaboratively promotes skills such as debating, motivation, and positively accepting other points of view
+* Digital technologies provide a learning environment that can be tailored to the individual, whilst enhancing the skills that would be developed under traditional collaborative work
+* A case study involving students undertaking a collaborative digital storytelling led to positive outcomes in terms of scores, suggesting that digital technologies are beneficial for collaborative work  
 
 5. Integrating Discussion & Summarisation in collaborative writing
 https://dl.acm.org/doi/pdf/10.1145/3334480.3381437
+* Wikum+, a collaborative writing system developed by researchers at MIT, was assessed in a pilot study whereby Wikum was used by users to collaborate on a document
+* It was found that Wikum's core features, such as its recursive summary feature and ability to add new threads on remaining points, were used to assist with the writing process
+* Wikum+ users felt that Wikum was inclusive, allowed for more coordination, and the incorporation of new ideas and iteration
+* Conclusion: collaborative writing is augmented by applications that enable efficient communication and collaboration
 
 6. The Role of Digital Technologies to Promote Collaborative Creativity in Language Education
 https://pmc.ncbi.nlm.nih.gov/articles/PMC8865196/
