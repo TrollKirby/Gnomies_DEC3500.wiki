@@ -34,14 +34,12 @@ https://dl.acm.org/doi/pdf/10.1145/3449211
 
 
 
-4. https://www.researchgate.net/publication/374858897_DIGITAL_APPROACH_TO_TEACH_CREATIVE_WRITING_WITH_SECONDARY_STUDENT_LEARNERS_OF_ENGLISH
-DIGITAL APPROACH TO TEACH CREATIVE WRITING WITH SECONDARY STUDENT LEARNERS OF ENGLISH
+4. DIGITAL APPROACH TO TEACH CREATIVE WRITING WITH SECONDARY STUDENT LEARNERS OF ENGLISH (https://www.researchgate.net/publication/374858897_DIGITAL_APPROACH_TO_TEACH_CREATIVE_WRITING_WITH_SECONDARY_STUDENT_LEARNERS_OF_ENGLISH)
 * Working collaboratively promotes skills such as debating, motivation, and positively accepting other points of view
 * Digital technologies provide a learning environment that can be tailored to the individual, whilst enhancing the skills that would be developed under traditional collaborative work
 * A case study involving students undertaking a collaborative digital storytelling led to positive outcomes in terms of scores, suggesting that digital technologies are beneficial for collaborative work  
 
-5. Integrating Discussion & Summarisation in collaborative writing
-https://dl.acm.org/doi/pdf/10.1145/3334480.3381437
+5. Integrating Discussion & Summarisation in collaborative writing (https://dl.acm.org/doi/pdf/10.1145/3334480.3381437)
 * Wikum+, a collaborative writing system developed by researchers at MIT, was assessed in a pilot study whereby Wikum was used by users to collaborate on a document
 * It was found that Wikum's core features, such as its recursive summary feature and ability to add new threads on remaining points, were used to assist with the writing process
 * Wikum+ users felt that Wikum was inclusive, allowed for more coordination, and the incorporation of new ideas and iteration
