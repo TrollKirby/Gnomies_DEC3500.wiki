@@ -106,6 +106,12 @@ https://dl.acm.org/doi/pdf/10.1145/3267305.3277807
 
 12. “It looks like you don’t agree” Idiosyncratic practices and preferences in collaborative writing- Contains good content
 https://dl.acm.org/doi/pdf/10.1145/3441000.3441032
+* Simultaneous editing in a live, continuously updated document makes it easy to contribute to others' work
+* On the other hand, it can also be frustrating (i.e. accidentally removing/adding to someone else's work)
+* An advantage of a shared document is the ability to share and receive as much information as possible
+* A tidy UI helps with communication
+* There exist benefits to tracing ideas in a text to the author that the ideas originate from
+* Conclusion: there exist benefits and drawbacks to collaborative writing, especially in a shared document - precautions must be taken to ensure collaborative writing is as beneficial as possible
 
 
 
