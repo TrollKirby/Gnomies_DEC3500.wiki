@@ -1,4 +1,4 @@
-The following papers were considered during the research process:
+### The following papers were considered during the research process:
 
 1. Designing and Evaluating a Collaborative Writing Process with Gamification Elements: Toward a Framework for Gamifying Collaboration Processes - (Includes Frameworks) https://aisel.aisnet.org/cgi/viewcontent.cgi?article=1146&context=thci
 * Gamification: when game design elements are used in non-game contexts [Wiethof, Tavanapour, Bittner]
@@ -113,5 +113,14 @@ https://dl.acm.org/doi/pdf/10.1145/3441000.3441032
 * There exist benefits to tracing ideas in a text to the author that the ideas originate from
 * Conclusion: there exist benefits and drawbacks to collaborative writing, especially in a shared document - precautions must be taken to ensure collaborative writing is as beneficial as possible
 
-
+### The following existing solutions were considered:
+* https://www.writealong.io/posts: an AI powered collaborative story writing program (continue stories others have written) (ONLINE)
+* https://frankenstories.writelike.org/games/new-game Frankenstories - Target towards students in physical classroom environments, with photo, text prompts with timers (MIXED)
+* https://addtothestory.com/ Creating an adventure story for peers to add to (very simple) (ONLINE)
+* https://byline.page/ Another similar website where users write stories. This one is line-by-line focused, with prompts. (ONLINE)
+* Brain-writing:
+* https://miro.com/brainstorming/what-is-brainwriting/#variations-of-brainwriting
+* https://switch-lit.com/ - a collaborative online writing platform
+* https://www.storyfork.app/ - another collaborative online writing platform - uses ‘branches’ (akin to Github) to create alternative versions of the same plot
+* https://storium.com/ - a online creative writing game
 
