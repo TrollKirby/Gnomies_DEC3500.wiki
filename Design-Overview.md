@@ -22,8 +22,20 @@ Prototype links:
 **Summary: (Problem space and how its addressed)**
 
 **Process: (Design process w/ images and how things evolved)**
+To get a better understanding of the problem space and what our eventual prototype was to be, we started research into our domain. 
+
+* Research into domain => key lessons as to what contributes to successful collaborative writing
+* User Research => Interviews (early interviews: writing group library, Wordsmiths Writing Club), searches into online forums: finding what users liked or disliked about collaborative writing
+* Additional brainstorming
+* This enabled us to collate critical design implications and start drafting the design requirements for a future prototype
+
+
+
 
 Task Allocation: (Who did what for the project)
+
+
+
 
 
 
