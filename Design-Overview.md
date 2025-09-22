@@ -1,4 +1,4 @@
-Welcome to the Gnomies_DEC3500 wiki!
+Welcome to the Gnomies_DECO3500 wiki!
 
 -
 
@@ -20,6 +20,9 @@ Conference Poster & Promotional Material:
 Prototype links:
 
 **Summary: (Problem space and how its addressed)**
+
+Our problem space evolved over time
+
 
 **Process: (Design process w/ images and how things evolved)**
 To get a better understanding of the problem space and what our eventual prototype was to be, we started research into our domain. 
