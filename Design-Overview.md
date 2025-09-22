@@ -8,13 +8,19 @@ Team Github WIKI to document process:
 
 **What methods did you use?**
 * Brainstorming
-* Research (interviews, papers)
-* Prototyping (Figma)
+* Research - interviews, papers, internet forums
+* Prototyping - Figma
 
 **How did your ideas evolve?**
 * Our ideas evolved by gaining additional information from research, as well as brainstorming our thoughts and ideas with the rest of the team.
 
 **What research informed you? What inspirations did you build on?**
+The research that informed us the most would be the following:
+* Knowledge gained from papers
+* Knowledge gained from current collaborative writers (through interviews)
+* Knowledge gained from internet forums and existing solutions
+
+Our current prototype is partially inspired by the Kahoot workflow.
 
 **Make it visual (record your process, take photos of affinity diagrams or**
 **scenario development, screenshots of Miro boards etc.)**
