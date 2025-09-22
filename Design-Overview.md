@@ -4,9 +4,11 @@ Welcome to the Gnomies_DECO3500 wiki!
 
 Team Github WIKI to document process:
 **How did you tackle the problem?**
+
 We approached this problem through a design thinking process, starting with confirming our domain as the learning and education space. Through brainstorming, interviews with a local creative writing library group and initial academic research, we narrowed our focus down into collaborative creative writing.
 
 **What methods did you use?**
+
 We used the following methods:
 * Brainstorming - we used Miro boards and the findings from our research to inform our brainstorming sessions, which were held on a weekly basis.
 * Research - interviews were conducted with a local creative writing group, UQ's Wordsmiths Writing Club, and four aspiring creative collaborative writers. Furthermore, we delved into academic papers sourced from Google Scholar and ACM Digital Library to deduce existing research regarding collaborative writing. We also explored internet forums to identify potentially unexplored pain points. Research was also conducted into existing online solutions, such as addtothestory, byline.page and storyfork.app.  
