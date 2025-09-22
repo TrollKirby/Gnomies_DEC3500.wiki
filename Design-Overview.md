@@ -4,21 +4,22 @@ Welcome to the Gnomies_DECO3500 wiki!
 
 Team Github WIKI to document process:
 **How did you tackle the problem?**
-
+We approached this problem through a design thinking process, starting with confirming our domain as the learning and education space. Through brainstorming, interviews with a local creative writing library group and initial academic research, we narrowed our focus down into collaborative creative writing.
 
 **What methods did you use?**
-* Brainstorming
-* Research - interviews, papers, internet forums
-* Prototyping - Figma
+We used the following methods:
+* Brainstorming - we used Miro boards and the findings from our research to inform our brainstorming sessions, which were held on a weekly basis.
+* Research - interviews were conducted with a local creative writing group, UQ's Wordsmiths Writing Club, and four aspiring creative collaborative writers. Furthermore, we delved into academic papers sourced from Google Scholar and ACM Digital Library to deduce existing research regarding collaborative writing. We also explored internet forums to identify potentially unexplored pain points. Research was also conducted into existing online solutions, such as addtothestory, byline.page and storyfork.app.  
+* Prototyping - Figma was used to create a polished, non-functional prototype. A functional prototype with websocket functionality was also recently developed.
 
 **How did your ideas evolve?**
 * Our ideas evolved by gaining additional information from research, as well as brainstorming our thoughts and ideas with the rest of the team.
 
 **What research informed you? What inspirations did you build on?**
-The research that informed us the most would be the following:
-* Knowledge gained from papers
-* Knowledge gained from current collaborative writers (through interviews)
-* Knowledge gained from internet forums and existing solutions
+Our research was conducted through a variety of sources:
+* Academic papers: Through research into 11 papers, we gained a greater understanding of the psychological and social considerations that must be undertaken when conducting collaborative writing. We also understood key design elements that lead to a successful collaborative writing system.
+* Interviews: We conducted interviews with writers, discovering that there exists the potential for conflict due to critique or differing ideas, that a group is typically dominated by the loudest member/subgroup, and that groups often splinter into smaller groups of likeminded individuals.
+* Analysis of existing solutions: we analysed a variety of existing online solutions such as writealong.io, addtothestory.com and switch-lit.com. We found a common issue - that when a narrative has multiple, uncoordinated collaborators, its structure becomes increasingly incoherent over time.
 
 Our current prototype is partially inspired by the Kahoot workflow.
 
