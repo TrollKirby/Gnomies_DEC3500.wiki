@@ -50,21 +50,21 @@ Our problem space focuses on collaborative creative writing. Based on user, onli
 * People complete work/tasks/steps at different speeds
 
 We aim to address this by creating a software prototype that has the following:
-* Functionality: What features or capabilities should the design have?
+* Functionality: 
 * * Voting interface
 * * Localised connections
 * * Text and drawing input
 * * Different phases (Writing and Prompting)
 * * Possibly allow for in session feedback
 
-• User Experience: How should users interact with the product?
+• User Experience: 
 * * Being able to vote on anonymous ideas to guide the group’s direction (Some element of being guided by group’s consensus) (ala quiplash, or teeKO) (e.g. Timers, Passing around)
 * * Some manner of time extensions? X per session
 
-Aesthetics: What should the design look like?
+Aesthetics: 
 * Focus on keeping function over form mostly
 
-* Technical Constraints: What technical limitations or guidelines need to be followed?
+* Technical Constraints: 
 * Communicate your ideas in another way (diagrams/sketches/sounds)
 * One main device, smaller connected ones?
 * Using a local server/hotspot to connect multiple devices
@@ -86,7 +86,7 @@ We also conducted analysis of technologies that presented existing solutions to 
 
 From these sources of information, along with some additional brainstorming, we were able to collate critical design implications, and start drafting the design requirements for a future prototype.
 
-We have now created a non-functional Figma prototype, and have started work on the functional prototype. Currently, Evie has set up websocket functionality for the functional prototype, and Zayn has created user scenarios for Aaron's Figma prototype.
+We have now created a non-functional Figma prototype, and have started work on the functional prototype. Currently, Evie has set up websocket functionality for the functional prototype, Zayn has created a semi-functional prototype, and Isaac has created paper mockups of the prototype.
 
 Task Allocation: (Who did what for the project)
 * Everyone: research into papers, brainstorming, figuring out the critical design implications and requirements, prototype ideation
