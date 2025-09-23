@@ -94,7 +94,7 @@ Task Allocation: (Who did what for the project)
 * Aaron: Wordsmith Writing Club summary, Figma prototype
 * Samuel: polished up GitHub wiki & Design Overview
 * Evie: set up websocket functionality for the functional prototype
-* Zayn: created user scenarios for Aaron's Figma prototype
+* Zayn: created user scenarios for Aaron's Figma prototype, implemented typing functionality for the functional prototype
 
 
 
