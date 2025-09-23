@@ -23,7 +23,7 @@ Our research was conducted through a variety of sources:
 * Interviews: We conducted interviews with writers, discovering that there exists the potential for conflict due to critique or differing ideas, that a group is typically dominated by the loudest member/subgroup, and that groups often splinter into smaller groups of likeminded individuals.
 * Analysis of existing solutions: we analysed a variety of existing online solutions such as writealong.io, addtothestory.com and switch-lit.com. We found a common issue - that when a narrative has multiple, uncoordinated collaborators, its structure becomes increasingly incoherent over time.
 
-Our current prototype is partially inspired by the Kahoot workflow.
+Our Figma prototype is partially inspired by the Kahoot workflow.
 
 **Make it visual (record your process, take photos of affinity diagrams or**
 **scenario development, screenshots of Miro boards etc.)**
