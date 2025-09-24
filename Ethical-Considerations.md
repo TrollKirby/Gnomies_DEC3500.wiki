@@ -19,4 +19,10 @@ We have considered a filter that the host of the session will implement to preve
 - Human Centered Interaction
 
 - Accessibility
-To ensure that the interface is as accessible as possible, 
+
+Due to the nature of the product, those with certain disabilities or impairments may struggle to engage in the ways predicted.
+
+!Blind people who do not have access to accessibility tools may have different creative processes, or be unable to interact the same way. (consider tts and stt). Other visually impaired people may have difficulty interacting, but may be fine with additional tools or consideration. (Colourblindness colour scheme, or they may have tools that assist them already)
+
+Those who are deaf are functoinally isolated from the group setting without hearing aids, or in the situation wherein those do not work/apply, may not be able to participate
+
