@@ -1,6 +1,4 @@
-[Current Prototype](https://www.figma.com/design/GuCdMABUhxBOPm4vE0hN0o/Ourstory-Draft?node-id=0-1&p=f&t=oJDb76SXHhPU6hLc-0)
-
-Figma Here
+[Current Prototype](https://www.figma.com/proto/GuCdMABUhxBOPm4vE0hN0o/StorySmash-Draft?node-id=57-301&t=5kSSaQIpsneyjzqK-1&starting-point-node-id=57%3A301)
 
 First prototype:
 
