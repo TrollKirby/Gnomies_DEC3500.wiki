@@ -5,4 +5,4 @@
 - [Ethical Considerations](https://github.com/TrollKirby/Gnomies_DEC3500/wiki/Ethical-Considerations)
 - [Prototype Development](https://github.com/TrollKirby/Gnomies_DEC3500/wiki/Prototype-Development)
 - [Evaluation and Refinements](https://github.com/TrollKirby/Gnomies_DEC3500/wiki/Evaluation-and-Refinements)
-- [Week 9 Check In]
+- [Week 9 Check In](https://github.com/TrollKirby/Gnomies_DEC3500/wiki/Week-9-Stand-Up)
