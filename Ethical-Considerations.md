@@ -12,10 +12,9 @@ All survey respondents are made aware of the purpose of the collection of data, 
 No data is recorded post session, to ensure data and privacy concerns are met
 
 
-# WORK IN PROGRESS #
 
 **Interactions**
-- During the use of the software, there exists the potential for users to misuse the typing and/or writing component of the software to inflict deliberate psychological or mental harm to an individual or multiple users through actions such as bullying, profanity or the submission of otherwise inappropriate material.
+During the use of the software, there exists the potential for users to misuse the typing and/or writing component of the software to inflict deliberate psychological or mental harm to an individual or multiple users through actions such as bullying, profanity or the submission of otherwise inappropriate material.
 We will create a Terms and Conditions page that outlines acceptable and unacceptable behaviour that users must read through before accepting. It is implied that, during the session, users' decisions will strive to generally be morally acceptable.
 We have considered a filter that the host of the session will implement to prevent profanity, but this would be quite complex to implement. Given the limited amount of time we have left, and in the name of creative liberty, we have decided not to implement a filter.
 
