@@ -23,6 +23,12 @@ We have considered a filter that the host of the session will implement to preve
 
 **Accessibility**
 
-- Due to the nature of the product, those with certain disabilities or impairments may struggle to engage in the ways predicted.
-!Blind people who do not have access to accessibility tools may have different creative processes, or be unable to interact the same way. (consider tts and stt). Other visually impaired people may have difficulty interacting, but may be fine with additional tools or consideration. (Colourblindness colour scheme, or they may have tools that assist them already) Those who are deaf are functoinally isolated from the group setting without hearing aids, or in the situation wherein those do not work/apply, may not be able to participate
+Due to the nature of the product, those with certain disabilities or impairments may struggle to engage in the ways predicted.
+Specifically, blind people who do not have access to accessibility tools may have different creative processes, or be unable to interact the same ways that those with un-hindered sight may. Additionally, other visually impaired people may have difficulty interacting, but may be fine with additional tools or consideration. 
+
+One potential way to address this would be to incorporate both text-to-speech and speech-to-text functionality to the program. This, however, comes with the risk of fundamentally changing the current interaction paradigms due to the nature and reliabilty of these tools. Furthermore, text-to-speech tools would require the implementation of additional peripherals, which may subtly affect the social component of the software. 
+
+Those who are deaf (who also have no access to hearing aids or the like) will similarly run into issues when using the tehcnonlogy, due to how the interaction methods are set up. This could potentially be partially alleviated through the introduction of ways within the softawre for collaborators to interact, but there are concerns as to how that would impact the experience as it is currently.
+
+Whilst these ethical concerncs are not addressed by our current prototype, there exists precedence for methods through which they could be implemented if the project was taken further.
 
