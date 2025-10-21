@@ -33,7 +33,13 @@ Our Figma prototype is partially inspired by the Kahoot workflow.
 Design Process Overview
 Other content guidelines in the brief
 
-Conference Poster & Promotional Material: TBD
+Conference Poster & Promotional Material:
+
+Conference Poster:
+
+Brochures:
+https://drive.google.com/file/d/1P4f3bVgvpnfW66KzlzI3NA_yD7OjjqdV/view?usp=sharing
+
 
 Prototype links:
 
