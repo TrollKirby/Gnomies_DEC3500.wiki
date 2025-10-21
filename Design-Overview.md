@@ -1,7 +1,5 @@
 Welcome to the Gnomies_DECO3500 wiki!
 
--
-
 Team Github WIKI to document process:
 **How did you tackle the problem?**
 
@@ -36,6 +34,7 @@ Other content guidelines in the brief
 Conference Poster & Promotional Material:
 
 Conference Poster:
+https://drive.google.com/file/d/1GJlAtqMOMjtLlBbMGjf_eayIgbKnEWt2/view?usp=sharing
 
 Brochures:
 https://drive.google.com/file/d/1P4f3bVgvpnfW66KzlzI3NA_yD7OjjqdV/view?usp=sharing
@@ -96,16 +95,8 @@ We have now created a non-functional Figma prototype, and have started work on t
 
 Task Allocation: (Who did what for the project)
 * Everyone: research into papers, brainstorming, figuring out the critical design implications and requirements, prototype ideation
-* Isaac: Surveys into current collaborative writers
+* Isaac: Surveys into current collaborative writers, Brochure
 * Aaron: Wordsmith Writing Club summary, Figma prototype
 * Samuel: polished up GitHub wiki & Design Overview
 * Evie: set up websocket functionality for the functional prototype
 * Zayn: created user scenarios for Aaron's Figma prototype, implemented semi-functional prototype
-
-
-
-
-
-
-
-Word limit 1000
