@@ -1,5 +1,3 @@
-CODE ITERATION PROCESS HERE
-
 **Design Requirements (Experience or Prototype)**
 
 _Functionality: What features or capabilities should the design have?_
