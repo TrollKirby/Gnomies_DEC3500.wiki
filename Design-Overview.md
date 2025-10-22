@@ -1,6 +1,5 @@
 Welcome to the Gnomies_DECO3500 wiki!
 
-Team Github WIKI to document process:
 **How did you tackle the problem?**
 
 We approached this problem through a design thinking process, starting with confirming our domain as the learning and education space. Through brainstorming, interviews with a local creative writing library group and initial academic research, we narrowed our focus down into collaborative creative writing.
