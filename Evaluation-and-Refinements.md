@@ -21,6 +21,7 @@ Prototype Feedback Round 2
 
 
 Where the project could go from here:
+
 In addition to the implementation of some of the features discussed above, implementing a large main screen with a wordcloud or other interaction may help those with smaller devices continue to particpate/interact without missing due to scrolling repeadtedly on their device.
 
 Ultimately, the project seems effective at helping to get people colaborating, though it is not a universal solution, as some may find it harder to get into and particpate than others.
