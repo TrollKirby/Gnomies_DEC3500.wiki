@@ -7,6 +7,14 @@ Specifically, the key feedback we recieved was that we needed to focus on furthe
 
 Some key insights we gained through the following week include the following:
 
+- Allow for adding comments during writing periods.
+   - Some users requested the ability to suggest changes live, or go through a round of feedback after the inital round of writing.
+
+- Voting Capabilities
+   - Participants expressed the desire to optionally take a re-vote in the case of a tie, instead of the prompt being randomly selected amongst those with the highest votes.
+
+- Custom Duration
+   - Whilst some users were happy with the current imposed time limits, some requested the addition of customisable time limits to further tailor their experience.
 
 
 
