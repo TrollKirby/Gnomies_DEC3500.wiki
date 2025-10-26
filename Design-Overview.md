@@ -55,15 +55,15 @@ Our problem space focuses on collaborative creative writing. Based on user, onli
 
 We aim to address this by creating a software prototype that has the following:
 * Functionality: 
-* * Voting interface
-* * Localised connections
-* * Text and drawing input
-* * Different phases (Writing and Prompting)
-* * Possibly allow for in session feedback
+  * Voting interface
+  * Localised connections
+  * Text and drawing input
+  * Different phases (Writing and Prompting)
+  * Possibly allow for in session feedback
 
 • User Experience: 
-* * Being able to vote on anonymous ideas to guide the group’s direction (Some element of being guided by group’s consensus) (ala quiplash, or teeKO) (e.g. Timers, Passing around)
-* * Some manner of time extensions? X per session
+  * Being able to vote on anonymous ideas to guide the group’s direction (Some element of being guided by group’s consensus) (ala quiplash, or teeKO) (e.g. Timers, Passing around)
+  * Some manner of time extensions? X per session
 
 Aesthetics: 
 * Focus on keeping function over form mostly
